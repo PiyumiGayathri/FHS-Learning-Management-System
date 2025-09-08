@@ -1,0 +1,14 @@
+May 28, 2024 5:07:12 PM gui.Home jButton3ActionPerformed
+WARNING: java.lang.ArithmeticException: / by zero
+May 28, 2024 5:11:29 PM gui.Dashboard jButton10ActionPerformed
+WARNING: java.lang.ArithmeticException: / by zero
+May 28, 2024 6:05:18 PM gui.ClassGradeManagement removeGradePanel
+WARNING: java.lang.NullPointerException
+May 28, 2024 6:05:36 PM gui.ClassGradeManagement removeGradePanel
+WARNING: java.lang.NullPointerException
+May 28, 2024 6:05:38 PM gui.ClassGradeManagement removeGradePanel
+WARNING: java.lang.NullPointerException
+May 28, 2024 6:07:11 PM gui.PaymentManagement RemoveNewPaymentPanel
+WARNING: java.lang.NullPointerException
+May 28, 2024 9:16:23 PM gui.SignIn jButton2ActionPerformed
+WARNING: java.lang.NullPointerException
